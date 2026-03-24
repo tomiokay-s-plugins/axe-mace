@@ -1,0 +1,17 @@
+name: AxeMace
+version: '1.0.0'
+main: com.axemace.AxeMacePlugin
+api-version: '1.21'
+authors: [athanwang]
+commands:
+  maxe:
+    description: Gives or reloads the Maxe.
+    usage: /maxe <give|reload> [player]
+    permission: axemace.admin
+  adminmaxe:
+    description: Opens the Maxe admin panel.
+    usage: /adminmaxe
+    permission: axemace.admin
+permissions:
+  axemace.admin:
+    default: op

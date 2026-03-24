@@ -1,0 +1,44 @@
+# Minimum fall distance to arm smash mode
+# Once armed, smash mode persists while airborne and resets on landing.
+drop-threshold: 7.0
+
+# How long shield disable lasts when hitting a blocking player (ticks)
+shield-disable-ticks: 100
+particles-enabled: true
+
+smash:
+  # Smash damage now uses vanilla-style fall scaling with Density level.
+
+  # Wind Burst I-style upward push after a smash hit
+  wind-burst-upward: 1.0
+
+  chain-multiplier:
+    # Air stack growth multiplier: damage goes 1x, growth, growth^2, etc.
+    growth: 1.0
+    # Hard cap for the stacking multiplier
+    max: 5.0
+
+item:
+  name: "&6&lMaxe"
+  lore:
+    - "&7A netherite axe fused with mace power."
+    - "&e7+ block drop: smash mode (Density + Wind Burst)."
+    - "&eAir chain hits scale damage until landing."
+  # Use your resource pack with this custom model data to give it a unique axe+mace look.
+  custom-model-data: 0
+  unbreakable: true
+  enchants:
+    sharpness: 5
+    efficiency: 5
+    silk-touch: 1
+    density: 5
+
+particles:
+  basic-hit-count: 18
+  smash-count: 35
+  shield-break-count: 30
+  kill-count: 80
+
+craft-limit:
+  max: 1
+  crafted: 0
